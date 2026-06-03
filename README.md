@@ -53,6 +53,28 @@ After the build finishes, find your executable in the **`dist`** folder:
 ```
 dist/
 └── TradingBridge2.0.exe
+└── config.json
+```
+config.json contain
+```
+{
+    "passphrase": "",
+    "accounts": {
+    "BROKER_A": {
+        "login": mt5 login here,
+        "password": "mt5 password",
+        "server": "Pepperstone-Demo",
+        "path": "C:/Program Files/MT5_BrokerA/terminal64.exe" 
+    "BROKER_B": {
+        "login": mt5 login,
+        "password": "mt5 password",
+        "server": "Pepperstone-Demo",
+        "path": "C:/Program Files/MT5_BrokerA/terminal64.exe" 
+    }
+    }
+}
+
+Where login, password, server, path can be change
 ```
 
 Double-click it, or run it from a terminal, to start the bridge.
