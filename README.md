@@ -1,5 +1,5 @@
 # TradingBridge 2.0
-
+============ config.json and .exe file should be in same folder ===================
 A guide to packaging the **TradingBridge 2.0** Python application — a FastAPI/Uvicorn webhook server that relays TradingView (PineConnector-style) alerts to MetaTrader 5 — into a standalone Windows executable (`.exe`) using **PyInstaller**. Once built, the `.exe` runs on any compatible Windows machine without a separate Python installation.
 
 ## Introduction
